@@ -1,0 +1,10 @@
+const { chromium } = require('playwright');
+const out = process.argv[2];
+(async () => { const b = await chromium.launch({ args: ['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'] });
+  const m = await b.newPage({ viewport: { width: 390, height: 844 } });
+  await m.goto('http://localhost:8080/'); await m.click('.nav-toggle'); await m.waitForTimeout(600);
+  await m.click('.primary-nav .menu > li:nth-child(3) .submenu-toggle'); await m.waitForTimeout(300);
+  await m.screenshot({ path: out + '/menu-m.png' });
+  const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
+  await p.goto('http://localhost:8080/blog/shopify-geo-ai-search-guide/', { waitUntil: 'networkidle' }); await p.waitForTimeout(800);
+  await p.screenshot({ path: out + '/post.png' }); await b.close(); })();

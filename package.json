@@ -1,0 +1,25 @@
+{
+  "name": "evolotech-theme",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild theme/evolotech/src/scene3d.js --bundle --minify --format=iife --target=es2019 --outfile=theme/evolotech/assets/js/scene3d.js --legal-comments=none",
+    "build:images": "node scripts/gen-images.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "@fontsource/poppins": "^5.3.1",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.5"
+  },
+  "private": true
+}

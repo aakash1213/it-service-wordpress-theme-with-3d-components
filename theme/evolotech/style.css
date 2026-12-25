@@ -1,0 +1,17 @@
+/*
+Theme Name: EvoloTech
+Theme URI: https://evolotech.com/
+Author: EvoloTech Software Solutions
+Author URI: https://evolotech.com/
+Description: Light, multi-page IT services theme for EvoloTech Software (Pune) built on the EvoloTech brand colours. Interactive 3D scenes (Three.js, bundled locally: particle logo morph, logo circuit, Shopify bag, chatbot, voice wave, globe), Shopify and AI agent landing pages, a software products catalogue, a client portfolio, careers with job applications and resume upload, a partners band, admin-managed content through custom post types, the Customizer and shortcodes, and built-in SEO and GEO: meta tags, Open Graph, Twitter cards, JSON-LD schema, breadcrumbs and llms.txt. Its own meta tags switch off automatically when Yoast SEO, All in One SEO or Rank Math is active, and it then adds only the page schema those plugins do not produce.
+Version: 3.1.0
+Requires at least: 6.4
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: evolotech
+Tags: business, portfolio, blog, custom-menu, custom-logo, featured-images, threaded-comments, translation-ready, one-column, two-columns
+*/
+
+/* The theme's styles are in assets/css/main.css. */

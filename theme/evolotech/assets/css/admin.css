@@ -1,0 +1,11 @@
+.evt-meta__field{margin:0 0 14px}
+.evt-meta__field>label{display:block;font-weight:600;margin-bottom:4px}
+.evt-meta__field--checkbox>label{font-weight:400}
+.evt-faqs__row{border:1px solid #dcdcde;border-radius:6px;padding:10px;margin-bottom:10px;background:#fbfbfc;display:grid;gap:6px}
+.evt-faqs__row .button-link-delete{justify-self:end}
+.evt-counter{display:block;font-size:11px;color:#646970;text-align:right}
+.evt-counter.is-over{color:#d63638;font-weight:600}
+.evt-media img{margin:6px 0;border-radius:4px}
+.evt-admin-card{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:20px 24px;max-width:900px;margin-top:16px}
+.evt-admin-card code{font-size:12px}
+.evt-admin-card table td,.evt-admin-card table th{padding:6px 10px;vertical-align:top;text-align:left}

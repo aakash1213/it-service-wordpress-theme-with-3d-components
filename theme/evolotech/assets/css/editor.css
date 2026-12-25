@@ -1,0 +1,7 @@
+/* Block editor: match front-end fonts and give the canvas a readable look. */
+@font-face { font-family: "Inter"; src: url("../fonts/inter-var.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Space Grotesk"; src: url("../fonts/space-grotesk-var.woff2") format("woff2"); font-weight: 300 700; }
+body { font-family: "Inter", system-ui, sans-serif; font-size: 17px; line-height: 1.7; color: #1b2142; }
+h1, h2, h3, h4, .editor-post-title__input { font-family: "Space Grotesk", "Inter", sans-serif; letter-spacing: -0.02em; }
+.wp-block-shortcode { font-size: 13px; }
+.wp-block-shortcode textarea { font-family: ui-monospace, Menlo, monospace; }

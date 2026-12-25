@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EvoloTech GEO blog images</title>
+<style>
+@font-face { font-family: Poppins; font-weight: 600; src: url(../../../theme/evolotech/assets/fonts/poppins-600.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-weight: 700; src: url(../../../theme/evolotech/assets/fonts/poppins-700.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-weight: 500; src: url(../../../theme/evolotech/assets/fonts/poppins-500.woff2) format('woff2'); }
+@font-face { font-family: Inter; font-weight: 100 900; src: url(../../../theme/evolotech/assets/fonts/inter-var.woff2) format('woff2'); }
+:root { --navy: #17384e; --blue: #145c89; --sky: #2f8fd8; --red: #c4000f; --ink: #1d2b36; --muted: #5d7183; --line: #d8e4ee; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #888; font-family: Inter, sans-serif; color: var(--ink); }
+.art { position: relative; width: 1200px; height: 675px; overflow: hidden; display: none; }
+.art.on { display: block; }
+.bg-soft { background: radial-gradient(900px 500px at 50% 60%, #ffffff 0%, #eef6fd 55%, #e3eef8 100%); }
+.grid-dots { position: absolute; inset: 0; background-image: radial-gradient(#c9dbea 1.2px, transparent 1.2px); background-size: 26px 26px; opacity: .55; mask-image: radial-gradient(closest-side, transparent 30%, #000 100%); -webkit-mask-image: radial-gradient(closest-side, transparent 30%, #000 100%); }
+.logo { position: absolute; height: 46px; }
+.logo.br { right: 34px; bottom: 26px; }
+.logo.tl { left: 40px; top: 32px; }
+.logo.tc { left: 50%; top: 22px; transform: translateX(-50%); height: 44px; }
+h1, h2, h3, .disp { font-family: Poppins, sans-serif; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 18px 40px -22px rgba(23,56,78,.35), 0 2px 6px rgba(23,56,78,.06); }
+svg.i { width: 64px; height: 64px; }
+.wire { position: absolute; inset: 0; pointer-events: none; }
+
+/* ---------- Feature-card layout (A2, B2) ---------- */
+.fcard { position: absolute; width: 240px; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; }
+.fcard h3 { font-size: 19px; padding: 0 12px; font-weight: 600; color: var(--navy); letter-spacing: -.01em; line-height: 1.2; }
+.fcard.l { left: 60px; } .fcard.r { right: 60px; }
+.fcard.t { top: 40px; } .fcard.m { top: 262px; } .fcard.b { top: 484px; }
+.browser { position: absolute; left: 345px; top: 92px; width: 510px; height: 410px; padding: 0; overflow: hidden; }
+.browser__bar { height: 36px; display: flex; align-items: center; gap: 7px; padding: 0 16px; border-bottom: 1px solid var(--line); background: #f7fafd; }
+.browser__bar i { width: 10px; height: 10px; border-radius: 50%; }
+.browser__body { padding: 16px 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.browser__title { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; }
+.browser__title b { font-family: Poppins; font-weight: 600; font-size: 17px; color: var(--navy); }
+.pill { font-size: 12px; font-weight: 600; color: var(--blue); background: #e8f2fb; border: 1px solid #cfe3f4; border-radius: 999px; padding: 5px 10px; display: inline-flex; gap: 6px; align-items: center; }
+.panel { border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: #fbfdff; }
+.panel h4 { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+.ln { height: 7px; border-radius: 4px; background: #dfe9f2; margin: 7px 0; }
+.chk { display: flex; align-items: center; gap: 8px; margin: 7px 0; }
+.chk span { width: 16px; height: 16px; border-radius: 50%; background: var(--blue); display: grid; place-items: center; flex: none; }
+.chk span::after { content: ''; width: 6px; height: 3px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg) translate(1px, -1px); }
+.globe { height: 160px; border-radius: 14px; background: radial-gradient(circle at 50% 50%, #2f8fd8 0 18%, #145c89 30%, #0f3b5a 44%, #dcebf7 45%, #eef6fc 100%); display: grid; place-items: center; position: relative; overflow: hidden; }
+.globe::before { content: ''; position: absolute; width: 230px; height: 230px; border-radius: 50%; border: 1px dashed rgba(20,92,137,.35); }
+.globe b { font-family: Poppins; font-weight: 700; color: #fff; font-size: 34px; letter-spacing: .02em; text-shadow: 0 4px 14px rgba(0,0,0,.25); position: relative; }
+.score { width: 64px; height: 64px; border-radius: 50%; border: 5px solid #2fbf71; display: grid; place-items: center; font-family: Poppins; font-weight: 700; font-size: 22px; color: var(--navy); line-height: 1; text-align: center; background: #fff; }
+.score small { display: block; font-size: 9px; color: var(--muted); font-weight: 600; }
+.podium { position: absolute; left: 420px; top: 470px; width: 360px; height: 90px; border-radius: 50%; background: radial-gradient(closest-side, #fff 0, #d5e8f8 55%, transparent 72%); }
+.podium::after { content: ''; position: absolute; inset: 14px 30px; border-radius: 50%; border: 2px solid rgba(47,143,216,.35); box-shadow: 0 0 40px rgba(47,143,216,.35); }
+.src { display: flex; gap: 10px; margin-top: 4px; }
+.src i { width: 30px; height: 30px; border-radius: 50%; background: #e8f2fb; border: 1px solid #cfe3f4; display: grid; place-items: center; }
+
+/* ---------- A1: What is GEO (typographic) ---------- */
+#a1 { background: #fff; }
+#a1 .stack { position: absolute; left: 0; right: 0; top: 138px; text-align: center; }
+#a1 .what { font-family: Poppins; font-weight: 700; font-size: 82px; color: #3f4a52; letter-spacing: -.02em; line-height: 1; }
+#a1 .geo { font-family: Poppins; font-weight: 700; font-size: 190px; color: var(--blue); letter-spacing: .02em; line-height: 1; margin-top: 4px; position: relative; display: inline-block; }
+#a1 .geo .o { position: relative; display: inline-block; }
+#a1 .rings { position: absolute; left: 50%; top: 55%; width: 196px; height: 196px; transform: translate(-50%, -50%); }
+#a1 .sub { font-family: Poppins; font-weight: 600; font-size: 44px; color: #3f4a52; line-height: 1.2; margin-top: 22px; }
+#a1 .sub em { font-style: normal; color: var(--red); }
+#a1 .tag { position: absolute; right: 40px; top: 38px; font: 600 15px Inter; color: var(--blue); background: #eef6fc; border: 1px solid #cfe3f4; border-radius: 999px; padding: 8px 16px; }
+
+/* ---------- A3 / B3: comparison ---------- */
+.cmp-head { position: absolute; left: 0; right: 0; top: 34px; text-align: center; }
+.cmp-head h2 { font-size: 38px; font-weight: 700; color: var(--navy); letter-spacing: -.02em; }
+.cmp-head p { font-size: 18px; color: var(--muted); margin-top: 6px; }
+.table { position: absolute; left: 70px; right: 70px; top: 136px; display: grid; grid-template-columns: 210px 1fr 1fr; gap: 0; overflow: hidden; }
+.table > div { padding: 15px 22px; border-bottom: 1px solid var(--line); font-size: 18px; line-height: 1.35; display: flex; align-items: center; }
+.table .h { font-family: Poppins; font-weight: 700; font-size: 26px; padding: 16px 22px; gap: 12px; }
+.table .h.seo { background: #eef4f9; color: var(--navy); }
+.table .h.geo { background: var(--blue); color: #fff; }
+.table .k { font-weight: 700; color: var(--navy); background: #f8fbfe; font-size: 16px; text-transform: uppercase; letter-spacing: .06em; }
+.table .g { background: #f2f8fd; color: #0f3b5a; font-weight: 500; }
+.table > div:nth-last-child(-n+3) { border-bottom: 0; }
+.table .blank { background: #fff; }
+
+/* ---------- B1: SEO vs GEO split ---------- */
+#b1 { background: linear-gradient(115deg, #f4f8fc 0 50%, #eef7f1 50% 100%); }
+#b1 .divider { position: absolute; left: 600px; top: -40px; width: 3px; height: 760px; background: linear-gradient(#cfdbe6, #b7cdb9); transform: rotate(14deg); transform-origin: center; }
+#b1 .side { position: absolute; top: 90px; width: 480px; text-align: center; }
+#b1 .side.l { left: 50px; } #b1 .side.r { right: 50px; }
+#b1 .big { font-family: Poppins; font-weight: 700; font-size: 128px; line-height: 1; letter-spacing: -.02em; }
+#b1 .l .big { color: var(--navy); } #b1 .r .big { color: #1f8a4c; }
+#b1 .cap { font-family: Poppins; font-weight: 600; font-size: 22px; color: var(--muted); margin-top: 6px; }
+#b1 .vs { position: absolute; left: 548px; top: 262px; width: 104px; height: 104px; border-radius: 50%; background: #fff; border: 2px solid var(--line); box-shadow: 0 16px 40px -18px rgba(23,56,78,.5); display: grid; place-items: center; font-family: Poppins; font-weight: 700; font-size: 34px; color: var(--navy); z-index: 3; }
+#b1 .shot { margin: 34px auto 0; width: 380px; padding: 16px; text-align: left; }
+#b1 .search { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 999px; padding: 9px 14px; font-size: 15px; color: var(--muted); }
+#b1 .res { margin-top: 12px; }
+#b1 .res .t { height: 9px; width: 60%; border-radius: 4px; background: #9fc0dc; margin: 10px 0 6px; }
+#b1 .res .d { height: 7px; border-radius: 4px; background: #e2ebf3; margin: 5px 0; }
+#b1 .bars { display: flex; align-items: flex-end; gap: 8px; height: 60px; margin-top: 12px; }
+#b1 .bars i { flex: 1; border-radius: 4px 4px 0 0; background: linear-gradient(#2f8fd8, #145c89); }
+#b1 .chat { display: flex; flex-direction: column; gap: 10px; }
+#b1 .q { align-self: flex-end; background: #1f8a4c; color: #fff; border-radius: 16px 16px 4px 16px; padding: 10px 14px; font-size: 15px; max-width: 85%; }
+#b1 .a { align-self: flex-start; background: #f1f7f3; border: 1px solid #d3e8da; border-radius: 16px 16px 16px 4px; padding: 10px 14px; font-size: 14px; color: #234; max-width: 92%; line-height: 1.45; }
+#b1 .a b { color: #1f8a4c; }
+#b1 .cite { display: flex; gap: 6px; flex-wrap: wrap; }
+#b1 .cite span { font-size: 12px; font-weight: 600; color: #1f6d40; background: #e3f3e9; border-radius: 999px; padding: 4px 9px; }
+#b1 .foot { position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; font-family: Poppins; font-weight: 600; font-size: 22px; color: var(--navy); }
+#b1 .foot em { font-style: normal; color: var(--red); }
+
+/* ---------- B2: shopping answer ---------- */
+.answer { position: absolute; left: 345px; top: 70px; width: 510px; height: 430px; padding: 0; overflow: hidden; }
+.answer .body { padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+.answer .q { align-self: flex-end; background: var(--blue); color: #fff; border-radius: 16px 16px 4px 16px; padding: 10px 14px; font-size: 15px; }
+.answer .a { background: #f5f9fd; border: 1px solid var(--line); border-radius: 16px 16px 16px 4px; padding: 12px 14px; font-size: 14px; line-height: 1.5; color: #23323e; }
+.prods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.prod { border: 1px solid var(--line); border-radius: 12px; padding: 8px; background: #fff; }
+.prod .ph { height: 62px; border-radius: 8px; background: linear-gradient(135deg, #e8f2fb, #cfe3f4); display: grid; place-items: center; }
+.prod b { display: block; font-size: 12px; margin-top: 6px; color: var(--navy); }
+.prod small { font-size: 11px; color: var(--muted); }
+.stars { color: #f4a300; font-size: 11px; letter-spacing: 1px; }
+
+.srcrow, .follow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.srcrow span { font-size: 12px; font-weight: 600; background: #e8f2fb; color: var(--blue); border-radius: 999px; padding: 5px 10px; }
+.srcrow span.me { background: var(--red); color: #fff; }
+.srcrow span.lbl { background: none; color: var(--muted); padding-left: 0; }
+.follow span { font-size: 13px; color: var(--navy); border: 1px dashed #b8cfe2; border-radius: 10px; padding: 7px 11px; }
+/* ---------- B3 results vs answer ---------- */
+#b3 .col { position: absolute; top: 134px; width: 500px; height: 410px; padding: 22px; }
+#b3 .col.l { left: 70px; } #b3 .col.r { right: 70px; }
+#b3 .col h3 { font-size: 24px; color: var(--navy); margin-bottom: 4px; }
+#b3 .col p.s { font-size: 15px; color: var(--muted); margin-bottom: 14px; }
+#b3 .r1 { border-bottom: 1px solid var(--line); padding: 10px 0; }
+#b3 .r1 .u { font-size: 12px; color: #2a7a3d; }
+#b3 .r1 .t { font-size: 16px; color: #1a4fa0; font-weight: 600; margin: 2px 0; }
+#b3 .r1 .d { height: 7px; border-radius: 4px; background: #e2ebf3; margin-top: 6px; }
+#b3 .ad { font-size: 11px; font-weight: 700; color: #333; border: 1px solid #999; border-radius: 4px; padding: 0 4px; margin-right: 6px; }
+#b3 .bubble { background: #f2f8fd; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; font-size: 15px; line-height: 1.55; color: #23323e; }
+#b3 .bubble b { color: var(--blue); }
+#b3 .user { background: var(--blue); color: #fff; border-radius: 16px 16px 4px 16px; padding: 10px 14px; font-size: 15px; margin-left: auto; width: fit-content; max-width: 90%; margin-bottom: 12px; }
+#b3 .srcs { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+#b3 .srcs span { font-size: 12px; font-weight: 600; background: #e8f2fb; color: var(--blue); border-radius: 999px; padding: 5px 10px; }
+#b3 .srcs span.me { background: var(--red); color: #fff; }
+#b3 .arrow { position: absolute; left: 576px; top: 300px; width: 48px; height: 48px; border-radius: 50%; background: #fff; border: 1px solid var(--line); display: grid; place-items: center; box-shadow: 0 10px 24px -12px rgba(23,56,78,.5); }
+#b3 .strip { position: absolute; left: 70px; right: 70px; bottom: 34px; height: 64px; border-radius: 16px; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; gap: 14px; font-family: Poppins; font-weight: 600; font-size: 22px; }
+#b3 .strip em { font-style: normal; color: #ffb3b9; }
+</style>
+</head>
+<body>
+
+<!-- Reusable icon sprite -->
+<svg width="0" height="0" style="position:absolute">
+	<defs>
+		<linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8fd8"/><stop offset="1" stop-color="#145c89"/></linearGradient>
+	</defs>
+	<symbol id="ic-entity" viewBox="0 0 64 64"><rect x="10" y="8" width="36" height="46" rx="5" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3"/><circle cx="28" cy="24" r="7" fill="url(#gb)"/><path d="M17 42c2-6 7-9 11-9s9 3 11 9" fill="none" stroke="url(#gb)" stroke-width="3" stroke-linecap="round"/><circle cx="48" cy="46" r="9" fill="#c4000f"/><path d="M44 46l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+	<symbol id="ic-schema" viewBox="0 0 64 64"><path d="M22 14l-12 18 12 18M42 14l12 18-12 18" fill="none" stroke="url(#gb)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 10L28 54" stroke="#c4000f" stroke-width="4" stroke-linecap="round"/></symbol>
+	<symbol id="ic-content" viewBox="0 0 64 64"><path d="M14 6h26l10 10v40a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3"/><rect x="19" y="18" width="18" height="12" rx="2" fill="url(#gb)" opacity=".85"/><path d="M19 37h22M19 44h16" stroke="url(#gb)" stroke-width="3" stroke-linecap="round"/><circle cx="47" cy="47" r="9" fill="#f4a300"/><path d="M47 42l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="#fff"/></symbol>
+	<symbol id="ic-mention" viewBox="0 0 64 64"><path d="M8 14a6 6 0 0 1 6-6h36a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H26l-12 10V42h0a6 6 0 0 1-6-6z" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3" stroke-linejoin="round"/><path d="M19 20h26M19 29h18" stroke="url(#gb)" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="46" r="9" fill="#c4000f"/><path d="M46.5 46h7M50 42.5v7" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></symbol>
+	<symbol id="ic-speed" viewBox="0 0 64 64"><path d="M10 44a22 22 0 1 1 44 0" fill="none" stroke="url(#gb)" stroke-width="4" stroke-linecap="round"/><path d="M32 44l12-14" stroke="#c4000f" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="44" r="5" fill="url(#gb)"/><path d="M16 36h4M22 24l3 3M32 18v4M42 24l-3 3" stroke="url(#gb)" stroke-width="3" stroke-linecap="round"/></symbol>
+	<symbol id="ic-monitor" viewBox="0 0 64 64"><rect x="6" y="10" width="52" height="34" rx="5" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3"/><path d="M14 36l9-10 8 6 11-13 8 7" fill="none" stroke="#c4000f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 54h16M32 44v10" stroke="url(#gb)" stroke-width="3" stroke-linecap="round"/></symbol>
+	<symbol id="ic-tag" viewBox="0 0 64 64"><path d="M8 10v20l26 26 22-22L30 8H10a2 2 0 0 0-2 2z" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="20" r="5" fill="url(#gb)"/><path d="M26 38l12-12" stroke="#c4000f" stroke-width="3" stroke-linecap="round"/></symbol>
+	<symbol id="ic-feed" viewBox="0 0 64 64"><rect x="8" y="8" width="48" height="48" rx="8" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3"/><path d="M18 22h28M18 32h28M18 42h18" stroke="url(#gb)" stroke-width="3" stroke-linecap="round"/><circle cx="46" cy="44" r="8" fill="#2fbf71"/><path d="M42.5 44l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+	<symbol id="ic-star" viewBox="0 0 64 64"><path d="M32 6l7.6 15.4 17 2.5-12.3 12 2.9 16.9L32 44.8l-15.2 8 2.9-16.9-12.3-12 17-2.5z" fill="#fff2d6" stroke="#f4a300" stroke-width="3" stroke-linejoin="round"/><path d="M24 30h16M24 37h10" stroke="url(#gb)" stroke-width="3" stroke-linecap="round"/></symbol>
+	<symbol id="ic-guide" viewBox="0 0 64 64"><path d="M32 14C24 8 14 8 8 10v40c6-2 16-2 24 4 8-6 18-6 24-4V10c-6-2-16-2-24 4z" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3" stroke-linejoin="round"/><path d="M32 14v40" stroke="url(#gb)" stroke-width="3"/><path d="M15 22h10M15 30h10M39 22h10M39 30h10" stroke="#c4000f" stroke-width="3" stroke-linecap="round"/></symbol>
+	<symbol id="ic-brand" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24" fill="#eaf3fb" stroke="url(#gb)" stroke-width="3"/><path d="M8 32h48M32 8c8 8 8 40 0 48M32 8c-8 8-8 40 0 48" fill="none" stroke="url(#gb)" stroke-width="2.5"/><circle cx="48" cy="48" r="9" fill="#c4000f"/><path d="M44.5 48l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+	<symbol id="ic-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+	<symbol id="ic-spark" viewBox="0 0 24 24"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z" fill="currentColor"/><path d="M19 2l.8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8z" fill="currentColor"/></symbol>
+	<symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+	<symbol id="ic-globe-s" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+	<symbol id="ic-doc-s" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+	<symbol id="ic-link-s" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+	<symbol id="ic-shield-s" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+	<symbol id="ic-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+
+<!-- ======================= A1: Blog 1 featured (typographic, ref 3) ======================= -->
+<section class="art" id="a1">
+	<svg class="wire" viewBox="0 0 1200 675" fill="none" stroke="#b9c3cb" stroke-width="2.5" stroke-linecap="round">
+		<g id="circuitL">
+			<path d="M0 300h120l24-24h70"/><circle cx="220" cy="276" r="6" fill="#fff"/>
+			<path d="M0 330h150l18 18h80"/><circle cx="254" cy="348" r="6" fill="#fff"/>
+			<path d="M0 360h90l30 30h40"/><circle cx="166" cy="390" r="6" fill="#fff"/>
+			<path d="M0 270h60l30-30h60"/><circle cx="156" cy="240" r="6" fill="#fff"/>
+			<path d="M0 410h40l26 26h120l20-20"/><circle cx="212" cy="412" r="6" fill="#fff"/>
+			<path d="M286 300v-36M286 300h-46" /><circle cx="286" cy="258" r="6" fill="#fff"/>
+		</g>
+		<use href="#circuitL" transform="translate(1200 0) scale(-1 1)"/>
+	</svg>
+	<img class="logo tl" src="../../../theme/evolotech/assets/brand/logo.png" alt="">
+	<div class="tag">EvoloTech Insights · AI Search</div>
+	<div class="stack">
+		<div class="what">What is</div>
+		<div class="geo">GE<span class="o">O<svg class="rings" viewBox="0 0 250 250" fill="none"><circle cx="125" cy="125" r="118" stroke="#c9d4dc" stroke-width="2" stroke-dasharray="6 7"/><circle cx="125" cy="125" r="104" stroke="#d6dee4" stroke-width="2"/><path d="M125 7a118 118 0 0 1 104 62" stroke="#c4000f" stroke-width="4" stroke-linecap="round"/><circle cx="229" cy="69" r="6" fill="#c4000f"/></svg></span></div>
+		<div class="sub">and what it means for your<br><em>brand’s reputation?</em></div>
+	</div>
+</section>
+
+<!-- ======================= A2: Blog 1 inline (framework, ref 1) ======================= -->
+<section class="art bg-soft" id="a2">
+	<div class="grid-dots"></div>
+	<svg class="wire" viewBox="0 0 1200 675" fill="none" stroke="#b8cfe2" stroke-width="2">
+		<path d="M300 115h20v120h25"/><path d="M300 337h45"/><path d="M300 559h20v-110h25"/>
+		<path d="M900 115h-20v120h-25"/><path d="M900 337h-45"/><path d="M900 559h-20v-110h-25"/>
+	</svg>
+	<div class="card fcard l t"><svg class="i"><use href="#ic-entity"/></svg><h3>Entity Clarity</h3></div>
+	<div class="card fcard l m"><svg class="i"><use href="#ic-schema"/></svg><h3>Structured Data</h3></div>
+	<div class="card fcard l b"><svg class="i"><use href="#ic-content"/></svg><h3>Answer-Ready Content</h3></div>
+	<div class="card fcard r t"><svg class="i"><use href="#ic-mention"/></svg><h3>Earned Mentions</h3></div>
+	<div class="card fcard r m"><svg class="i"><use href="#ic-speed"/></svg><h3>Fast, Crawlable Site</h3></div>
+	<div class="card fcard r b"><svg class="i"><use href="#ic-monitor"/></svg><h3>AI Visibility Tracking</h3></div>
+	<div class="podium"></div>
+	<div class="card browser">
+		<div class="browser__bar"><i style="background:#ff6b5f"></i><i style="background:#ffbd2e"></i><i style="background:#29c940"></i></div>
+		<div class="browser__body">
+			<div class="browser__title"><b>Brand in AI Answers</b><span class="pill"><svg width="13" height="13" style="color:#145c89"><use href="#ic-spark"/></svg>GEO Report</span></div>
+			<div class="globe"><b>GEO</b></div>
+			<div class="panel"><h4><svg width="14" height="14" style="color:#145c89"><use href="#ic-spark"/></svg>How AI describes you</h4><div class="ln" style="width:95%"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:88%"></div><div class="ln" style="width:60%"></div></div>
+			<div class="panel"><h4>Cited sources</h4><div class="src"><i><svg width="15" height="15" style="color:#145c89"><use href="#ic-globe-s"/></svg></i><i><svg width="15" height="15" style="color:#145c89"><use href="#ic-shield-s"/></svg></i><i><svg width="15" height="15" style="color:#145c89"><use href="#ic-doc-s"/></svg></i><i><svg width="15" height="15" style="color:#145c89"><use href="#ic-link-s"/></svg></i></div><div class="ln" style="width:70%;margin-top:12px"></div></div>
+			<div class="panel" style="display:flex;justify-content:space-between;align-items:center"><div style="flex:1"><h4>Narrative check</h4><div class="chk"><span></span><div class="ln" style="width:70%;margin:0"></div></div><div class="chk"><span></span><div class="ln" style="width:55%;margin:0"></div></div></div><div class="score">92<small>/100</small></div></div>
+		</div>
+	</div>
+	<img class="logo tc" src="../../../theme/evolotech/assets/brand/logo.png" alt="">
+</section>
+
+<!-- ======================= A3: Blog 1 inline (SEO vs GEO table) ======================= -->
+<section class="art bg-soft" id="a3">
+	<div class="cmp-head"><h2>SEO vs GEO at a glance</h2><p>Same foundations, a different finish line</p></div>
+	<div class="card table">
+		<div class="blank"></div>
+		<div class="h seo"><svg width="26" height="26"><use href="#ic-search"/></svg>SEO</div>
+		<div class="h geo"><svg width="26" height="26"><use href="#ic-spark"/></svg>GEO</div>
+		<div class="k">Goal</div><div>Rank pages in search results</div><div class="g">Be cited and described correctly in AI answers</div>
+		<div class="k">Optimises</div><div>Pages and keywords</div><div class="g">Your brand as an entity: who, what, where</div>
+		<div class="k">Output</div><div>A list of ten blue links</div><div class="g">One written answer from many sources</div>
+		<div class="k">Key signals</div><div>Relevance, links, page experience</div><div class="g">Clarity, consistency, trusted third-party mentions</div>
+		<div class="k">Success</div><div>Rankings, clicks, traffic</div><div class="g">Mentions, citations, accuracy, sentiment</div>
+	</div>
+	<img class="logo br" src="../../../theme/evolotech/assets/brand/logo.png" alt="" style="bottom:20px">
+</section>
+
+<!-- ======================= B1: Blog 2 featured (SEO vs GEO split, ref 2) ======================= -->
+<section class="art" id="b1">
+	<div class="divider"></div>
+	<img class="logo tl" src="../../../theme/evolotech/assets/brand/logo.png" alt="" style="top:22px;left:30px;height:40px">
+	<div class="side l">
+		<div class="big">SEO</div>
+		<div class="cap">Search engines give results</div>
+		<div class="card shot">
+			<div class="search"><svg width="18" height="18" style="color:#145c89"><use href="#ic-search"/></svg>best shopify agency in pune</div>
+			<div class="res"><div class="t"></div><div class="d"></div><div class="d" style="width:80%"></div><div class="t" style="width:45%"></div><div class="d" style="width:90%"></div></div>
+			<div class="bars"><i style="height:30%"></i><i style="height:42%"></i><i style="height:38%"></i><i style="height:55%"></i><i style="height:70%"></i><i style="height:86%"></i><i style="height:100%"></i></div>
+		</div>
+	</div>
+	<div class="vs">VS</div>
+	<div class="side r">
+		<div class="big">GEO</div>
+		<div class="cap">AI engines give answers</div>
+		<div class="card shot chat">
+			<div class="q">Which Shopify agency in Pune should I hire?</div>
+			<div class="a"><b>EvoloTech Software</b> builds Shopify and Shopify Plus stores in Pune and has done so since 2015…</div>
+			<div class="cite"><span>evolotech.com</span><span>GoodFirms</span><span>Google reviews</span></div>
+		</div>
+	</div>
+	<div class="foot">For every website and online store, you now need <em>both</em>.</div>
+</section>
+
+<!-- ======================= B2: Blog 2 inline (e-commerce GEO, ref 1) ======================= -->
+<section class="art bg-soft" id="b2">
+	<div class="grid-dots"></div>
+	<svg class="wire" viewBox="0 0 1200 675" fill="none" stroke="#b8cfe2" stroke-width="2">
+		<path d="M300 115h20v120h25"/><path d="M300 337h45"/><path d="M300 559h20v-110h25"/>
+		<path d="M900 115h-20v120h-25"/><path d="M900 337h-45"/><path d="M900 559h-20v-110h-25"/>
+	</svg>
+	<div class="card fcard l t"><svg class="i"><use href="#ic-tag"/></svg><h3>Product Schema</h3></div>
+	<div class="card fcard l m"><svg class="i"><use href="#ic-feed"/></svg><h3>Clean Product Feeds</h3></div>
+	<div class="card fcard l b"><svg class="i"><use href="#ic-star"/></svg><h3>Reviews &amp; Ratings</h3></div>
+	<div class="card fcard r t"><svg class="i"><use href="#ic-guide"/></svg><h3>Buying-Guide Content</h3></div>
+	<div class="card fcard r m"><svg class="i"><use href="#ic-speed"/></svg><h3>Core Web Vitals</h3></div>
+	<div class="card fcard r b"><svg class="i"><use href="#ic-brand"/></svg><h3>Consistent Brand Facts</h3></div>
+	<div class="podium" style="top:482px"></div>
+	<div class="card answer">
+		<div class="browser__bar"><i style="background:#ff6b5f"></i><i style="background:#ffbd2e"></i><i style="background:#29c940"></i><span class="pill" style="margin-left:auto"><svg width="13" height="13" style="color:#145c89"><use href="#ic-spark"/></svg>AI shopping answer</span></div>
+		<div class="body">
+			<div class="q">Gift hamper ideas under ₹2,000 that ship to Pune?</div>
+			<div class="a">Here are three well-reviewed options with delivery to Pune. Prices and stock are taken from each store’s product data.</div>
+			<div class="prods">
+				<div class="prod"><div class="ph"><svg width="30" height="30" style="color:#145c89"><use href="#ic-bag"/></svg></div><b>Festive Hamper</b><small>₹1,499 · In stock</small><div class="stars">★★★★★</div></div>
+				<div class="prod"><div class="ph"><svg width="30" height="30" style="color:#145c89"><use href="#ic-bag"/></svg></div><b>Tea Lover’s Box</b><small>₹1,250 · In stock</small><div class="stars">★★★★☆</div></div>
+				<div class="prod"><div class="ph"><svg width="30" height="30" style="color:#145c89"><use href="#ic-bag"/></svg></div><b>Dry Fruit Tray</b><small>₹1,899 · 2-day ship</small><div class="stars">★★★★★</div></div>
+			</div>
+			<div class="srcrow"><span class="lbl">Sources</span><span class="me">yourstore.in</span><span>gift-guide blog</span><span>customer reviews</span></div>
+			<div class="follow"><span>Compare delivery times</span><span>Show vegan options</span></div>
+		</div>
+	</div>
+	<img class="logo tc" src="../../../theme/evolotech/assets/brand/logo.png" alt="">
+</section>
+
+<!-- ======================= B3: Blog 2 inline (results vs answer) ======================= -->
+<section class="art bg-soft" id="b3">
+	<div class="cmp-head" style="top:30px"><h2>One question, two journeys</h2><p>“Traditional search gives results. Generative search gives an answer.”</p></div>
+	<div class="card col l">
+		<h3>Search engine</h3><p class="s">The shopper compares links and clicks</p>
+		<div class="r1"><div class="u"><span class="ad">Ad</span>example-store.com</div><div class="t">Running Shoes – Big Sale</div><div class="d"></div></div>
+		<div class="r1"><div class="u">yourstore.in › running-shoes</div><div class="t">Men’s Running Shoes | Your Store</div><div class="d"></div><div class="d" style="width:70%"></div></div>
+		<div class="r1"><div class="u">review-site.com › best-shoes</div><div class="t">10 Best Running Shoes in India</div><div class="d"></div></div>
+		<div class="r1" style="border:0"><div class="u">marketplace.com</div><div class="t">Running shoes – thousands of results</div><div class="d" style="width:60%"></div></div>
+	</div>
+	<div class="arrow"><svg width="22" height="22" style="color:#17384e"><use href="#ic-arrow"/></svg></div>
+	<div class="card col r">
+		<h3>AI assistant</h3><p class="s">The shopper reads one answer, then acts</p>
+		<div class="user">Best running shoes for flat feet under ₹5,000?</div>
+		<div class="bubble">For flat feet, look for <b>stability shoes</b> with firm arch support. Good options under ₹5,000 include the <b>Your Store StrideMax</b> (4.6★, free returns)…</div>
+		<div class="srcs"><span class="me">yourstore.in</span><span>review-site.com</span><span>runners’ forum</span></div>
+		<div class="follow" style="margin-top:22px"><span>Which size should I buy?</span><span>Is delivery free to Pune?</span></div>
+		<p class="s" style="margin:18px 0 0">Your store is only in this answer if AI systems can read and trust its product data.</p>
+	</div>
+	<div class="strip"><span>Win the click with <em>SEO</em>&nbsp;&nbsp;·&nbsp;&nbsp;Win the answer with <em>GEO</em></span></div>
+</section>
+
+<script>
+	const id = new URLSearchParams(location.search).get('img') || 'a1';
+	document.getElementById(id).classList.add('on');
+</script>
+</body>
+</html>
