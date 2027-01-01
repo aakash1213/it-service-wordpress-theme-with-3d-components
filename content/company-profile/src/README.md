@@ -5,7 +5,8 @@
 - `content.js`: services, products, client work, and the tool logos shown beside each service. Edit text here.
 - `build.js`, `style.css`: page layouts. `node build.js ../EvoloTech-Company-Profile-2027.pdf` rebuilds the PDF (needs `playwright` and `qrcode`).
 - `logos.js`: exports the brand logos in `img/logos`. Logos are trademarks of their owners.
-- `scene.js`, `scene.html`, `render-scenes.js`: the 3D emblem on the contact page (needs `three` and `esbuild`).
+- `img/emblem.svg`: the logo emblem on the contact page, traced from `img/logo.png`.
+- The dark blue behind headings is `--p` in `style.css` (15,54,84 = #0F3654).
 
 ## Photos
 
