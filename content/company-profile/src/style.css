@@ -12,13 +12,16 @@ body{font-family:Jost,Deva,sans-serif;color:var(--ink);font-size:10.5pt;line-hei
 .lead{font-size:13.5pt;line-height:1.42}.dark .lead{color:#d3e5f2}
 .ft{position:absolute;left:20mm;right:20mm;bottom:10mm;display:flex;gap:9mm;font-size:8.5pt;color:var(--mute)}.ft b{margin-left:auto;color:var(--red);font-weight:600;font-size:10pt}.dark .ft{color:#a9c6da}.dark .ft b{color:#fff}
 /* rows */
-.rows{position:absolute;left:0;right:0;top:54mm}.row{position:relative;display:grid;grid-template-columns:54mm 1fr;column-gap:6mm;padding:0 20mm 0 33mm}
-.row .in{display:contents}.row h3{font-size:15pt;line-height:1.15;color:var(--blue);margin-bottom:1.2mm}.row p{color:var(--mute);font-size:11pt;line-height:1.34}
-.row ul{columns:2;column-gap:4mm;padding-top:.5mm}.row li{font-size:11pt;line-height:1.25;padding:0 0 1.7mm;break-inside:avoid}
-.row+.row::before{content:"";position:absolute;left:33mm;right:20mm;top:-4.5mm;border-top:.25mm solid var(--line)}
+.rows{position:absolute;left:0;right:0;top:54mm}.row{position:relative;display:grid;grid-template-columns:47mm 1fr 30mm;column-gap:4.5mm;padding:0 20mm}
+.row .in{display:contents}.row h3{font-size:14pt;line-height:1.15;color:var(--blue);margin-bottom:1.2mm}.row p{color:var(--mute);font-size:10.5pt;line-height:1.32}
+.row ul{columns:2;column-gap:3mm;padding-top:.5mm}.row li{font-size:10.5pt;line-height:1.22;padding:0 0 1.6mm;break-inside:avoid}
+.row+.row::before{content:"";position:absolute;left:20mm;right:20mm;top:-4.5mm;border-top:.25mm solid var(--line)}
 /* work */
 .shots{position:absolute;left:20mm;right:20mm;display:grid;gap:6.5mm 6mm}.shot .im{display:block;border-radius:1.6mm;overflow:hidden;background:#123}.shot img{display:block;width:100%}
 .shot .c{display:flex;justify-content:space-between;align-items:baseline;margin-top:1.6mm}.shot b{font-weight:600;font-size:11.5pt}.shot .u{color:var(--sky);font-size:9pt}.shot .s{color:#b5cfe0;font-size:9.5pt;line-height:1.2}
 
 p,.pg div{text-wrap:pretty}.row p,.lead{text-wrap:balance}
 b{font-weight:600}
+.tools{display:grid;grid-template-columns:repeat(3,8mm);gap:3mm 3mm;justify-content:end;align-content:start;padding-top:.8mm}.tools img{width:8mm;height:8mm;object-fit:contain}
+.strip{display:flex;justify-content:space-between;text-align:center}.strip img{display:block;margin:0 auto 1.4mm;max-width:17mm;object-fit:contain}.strip span{font-size:9.5pt;line-height:1.1;color:var(--ink);white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm}.two p{font-size:12.5pt;line-height:1.42}

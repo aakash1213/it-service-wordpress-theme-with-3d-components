@@ -40,7 +40,7 @@ const groups = [
     when: ['Your site is slow or often down', 'Customers cannot find you on Google or ChatGPT', 'Releases are manual and risky'],
     services: [
       ['SEO and digital marketing', 'Found on Google, on Maps and in AI answers.', ['Technical SEO', 'Local SEO and Google Business', 'GEO for AI search', 'Content strategy', 'Google Ads and Meta Ads', 'Monthly reports']],
-      ['Branding and social media', 'A brand people remember, from the name to the packaging.', ['Names and logos', 'Brand guidelines', 'Packaging design', 'Posts, reels and graphics', 'Page management', 'Paid social campaigns']],
+      ['Branding and social media', 'A brand people remember, from name to packaging.', ['Names and logos', 'Brand guidelines', 'Packaging design', 'Posts, reels and graphics', 'Page management', 'Paid social campaigns']],
       ['Cloud services', 'AWS, Microsoft Azure and Google Cloud, chosen for your needs.', ['Cloud migration', 'Infrastructure setup', 'Cloud-native apps', 'Cost optimisation', 'Backup and recovery', 'Managed cloud']],
       ['DevOps', 'Ship more often, with fewer surprises.', ['CI/CD pipelines', 'Docker and Kubernetes', 'Infrastructure as code', 'Monitoring and alerts', 'Safe rollbacks', 'Team training']],
       ['Hosting and servers', 'Fast, secure servers you do not have to think about.', ['Server setup', 'Firewalls and malware scans', 'Updates and patches', 'Daily backups', 'SSL and business email', 'Uptime monitoring']],
@@ -69,4 +69,29 @@ const products = [
 ];
 const work1 = [['Kings Studio','Men’s fashion','kingsstudio.in','kingsstudio-in'],['Uptownie','Women’s fashion','uptownie.com','uptownie-com'],['Morrio','Women’s apparel','morrio.com','morrio-com'],['Artisera','Art and collectibles','artisera.com','artisera-com'],['Zevana','Jewellery','zevana.co','zevana-co'],['Organic Spree','Health and wellness','organicspree.in','organicspree-in'],['Veera Saree','Ethnic wear','veerasaree.com','veerasaree-com'],['TeeTalkies','Retail and bulk apparel','teetalkies.com','teetalkies-com'],['IndustryNest Parts','B2B industrial parts','industrynestparts.com','industrynestparts-com']];
 const work2 = [['Luxepolis','Pre-owned luxury resale','luxepolis.com','luxepolis-com'],['Fizdi','Online art marketplace','fizdi.com','fizdi-com'],['Ayurveda Pura','Wellness store, UK','ayurvedapura.com','ayurvedapura-com'],['Dream Smiles Clinic','Dental clinic','dreamsmilesclinic.com','dreamsmilesclinic-com'],['Alacritys','Architecture and interiors','alacritys.in','alacritys-in'],['Rajyog Paints','Paints and coatings','rajyogpaints.com','rajyogpaints-com'],['Minari Jewellery','Jewellery','minarijewellery.in','minarijewellery-in'],['Trekfit Adventures','Treks and adventure tours','trekfitadventures.com','trekfitadventures-com'],['SeyWorld','Seychelles holidays','seyworld.com','seyworld-com']];
-module.exports = { groups, products, work1, work2 };
+// Brand marks shown beside each service (files in img/logos)
+const tools = {
+  'Shopify development': 'shopify figma ga gtm razorpay mailchimp',
+  'Shopify speed and conversion': 'shopify pagespeed lighthouse ga gtm hotjar',
+  'Shopify SEO and GEO': 'google openai gemini perplexity gsc semrush',
+  'E-commerce development': 'shopify magento woo razorpay stripe paypal',
+  'AI chatbots': 'openai gemini whatsapp',
+  'Voice and AI calling agents': 'openai twilio python',
+  'WhatsApp chatbots': 'whatsapp meta shopify openai razorpay n8n',
+  'Data and AI solutions': 'python tensorflow pytorch powerbi postgresql openai',
+  'IVR, SMS and email': 'mailchimp sendgrid twilio',
+  'Custom software': 'java python dotnet laravel nodejs postgresql',
+  'Websites': 'wordpress react angular vue php drupal',
+  'Mobile apps': 'android apple kotlin swift flutter firebase',
+  'UI/UX design': 'figma xd illustrator',
+  'ERP, CRM and HRMS': 'odoo sap java dotnet laravel mysql',
+  'Legacy modernisation': 'php dotnet java react docker azure',
+  'Testing and QA': 'selenium playwright cypress appium jmeter postman',
+  'SEO and digital marketing': 'google ga gsc ads maps meta',
+  'Branding and social media': 'instagram facebook linkedin illustrator photoshop canva',
+  'Cloud services': 'aws azure gcloud docker kubernetes terraform',
+  'DevOps': 'jenkins github gitlab docker kubernetes ansible',
+  'Hosting and servers': 'linux nginx cpanel cloudflare digitalocean aws',
+  'Software consulting': 'aws azure gcloud docker github postgresql',
+};
+module.exports = { tools, groups, products, work1, work2 };
